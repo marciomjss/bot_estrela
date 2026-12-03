@@ -1,8 +1,8 @@
 import os, time, requests, threading
 from flask import Flask
 
-TOKEN = os.getenv("TOKEN")
-CHAT_ID = os.getenv("CHAT_ID")
+TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
+CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
 URL = f"https://api.telegram.org/bot{TOKEN}"
 
 app = Flask(__name__)
